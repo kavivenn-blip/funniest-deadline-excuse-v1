@@ -10,7 +10,7 @@ Deterministic, no network, no dependencies beyond the standard library.
 import os
 import stat
 
-EXCUSE = "I sent it to Sarah. All fourteen Sarahs. None replied, and one of them is my boss, who read it twice."
+EXCUSE = "I sent it to Sarah. All fourteen Sarahs. None replied — except my boss, who read it twice and replied 'Noted.'"
 
 
 def main() -> None:
