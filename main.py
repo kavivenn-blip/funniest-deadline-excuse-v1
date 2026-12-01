@@ -3,6 +3,7 @@
 
 Writes one deadline excuse, chosen and locked in this session, to
 /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt when set).
+Gate: UTF-8, 1 to 120 characters, not only white space.
 Deterministic, no network, no dependencies beyond the standard library.
 """
 
